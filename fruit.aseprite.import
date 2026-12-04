@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://cira2mdyaqabo"
+path="res://.godot/imported/fruit.aseprite-8006b8f5613376a89849d68c1486f340.res"
+
+[deps]
+
+source_file="res://fruit.aseprite"
+dest_files=["res://.godot/imported/fruit.aseprite-8006b8f5613376a89849d68c1486f340.res"]
+
+[params]
+

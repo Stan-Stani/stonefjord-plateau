@@ -33,16 +33,16 @@ sources/0 = SubResource("TileSetAtlasSource_o6xl0")
 radius = 6.0
 height = 28.0
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_1eqy6"]
-radius = 8.0
-
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_1eqy6"]
 shader = ExtResource("10_choun")
 shader_parameter/size = Vector2(16, 6)
 shader_parameter/tone0 = Color(0, 0, 0, 1)
-shader_parameter/tone1 = Color(0, 0, 0, 1)
-shader_parameter/tone2 = Color(0, 0, 0, 1)
-shader_parameter/tone3 = Color(0, 0, 0, 1)
+shader_parameter/tone1 = Color(0.33333334, 0.33333334, 0.33333334, 1)
+shader_parameter/tone2 = Color(0.6666667, 0.6666667, 0.6666667, 1)
+shader_parameter/tone3 = Color(1, 1, 1, 1)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1eqy6"]
+radius = 8.0
 
 [node name="Main" type="Node2D" unique_id=1177477874]
 y_sort_enabled = true
@@ -79,23 +79,27 @@ sprite_frames = ExtResource("5_tefeu")
 autoplay = "default"
 
 [node name="GenericFruit" type="AnimatedSprite2D" parent="." unique_id=1419666124]
-position = Vector2(254, 134)
+position = Vector2(255, 134)
 sprite_frames = ExtResource("7_tipki")
 
 [node name="SpikyFruit" type="Area2D" parent="." unique_id=1193764726]
-position = Vector2(171, 154)
+position = Vector2(158, 160)
 script = ExtResource("8_choun")
 
 [node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="SpikyFruit" unique_id=1747386777]
 sprite_frames = ExtResource("8_85g3d")
 
+[node name="ColorRect" type="ColorRect" parent="SpikyFruit/AnimatedSprite2D2" unique_id=684103429]
+z_as_relative = false
+material = SubResource("ShaderMaterial_1eqy6")
+offset_left = -8.0
+offset_top = 3.0
+offset_right = 8.0
+offset_bottom = 9.0
+
 [node name="CollisionShape2D" type="CollisionShape2D" parent="SpikyFruit" unique_id=1199334188]
+visible = false
 shape = SubResource("CircleShape2D_1eqy6")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="SpikyFruit" unique_id=178719362]
 sprite_frames = ExtResource("8_85g3d")
-
-[node name="ColorRect" type="ColorRect" parent="." unique_id=1393834027]
-material = SubResource("ShaderMaterial_1eqy6")
-offset_right = 40.0
-offset_bottom = 40.0

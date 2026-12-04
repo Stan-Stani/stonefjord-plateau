@@ -1,6 +1,6 @@
 shader_type canvas_item;
 
-uniform sampler2D screen_text : hint_screen_texture, filter_nearest;
+uniform sampler2D screen_tex : hint_screen_texture, filter_nearest;
 
 // ellipseish
 uniform vec2 size = vec2(16.0, 16.0);
@@ -18,16 +18,30 @@ void vertex() {
 
 void fragment() {
 	// Called for every pixel the material is visible on.
+	// Represents an art pixel
 	vec2 px = floor(UV * size) + 0.5;
-	//vec2 d = (px / size - 0.5) * 2.0;
+	// d represents distance to center
+	vec2 d = (px / size - 0.5) * 2.0;
 	
-	float value = fract(sin(dot(px, vec2(12.9898, 78.233))) * 43758.5453);
 	
-	COLOR = vec4(px / size, 0.0, 1.0);
+	//COLOR = vec4(px / size, 0.0, 1.0);
 	
-	//if (dot(d, d) > 1.0) {
-		//discard;
-	//}
+	if (dot(d, d) > 1.0) {
+		discard;
+	}
+	
+	 // Which tone is underneath?
+    vec3 behind = texture(screen_tex, SCREEN_UV).rgb;
+    vec3 tones[4] = vec3[4](tone0.rgb, tone1.rgb, tone2.rgb, tone3.rgb);
+    int idx = 0;
+    float best = 99.0;
+    for (int i = 0; i < 4; i++) {
+        float dist = distance(behind, tones[i]);
+        if (dist < best) { best = dist; idx = i; }
+    }
+
+    // One step darker, stopping at black
+    COLOR = vec4(tones[max(idx - 1, 0)], 1.0);
 	
 	
 }
