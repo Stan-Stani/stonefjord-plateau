@@ -10,6 +10,7 @@
 [ext_resource type="SpriteFrames" uid="uid://qgidax4r3xiv" path="res://flora/fruit/spiky.aseprite" id="8_85g3d"]
 [ext_resource type="Script" uid="uid://cf3mm4lwwj5qt" path="res://flora/fruit/spiky_fruit.gd" id="8_choun"]
 [ext_resource type="Shader" uid="uid://bulw0kf3iglbv" path="res://shadow.gdshader" id="10_choun"]
+[ext_resource type="Shader" uid="uid://wsndvt2dwajg" path="res://shaders/lessons/2.gdshader" id="11_ya4ey"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_o6xl0"]
 texture = ExtResource("1_tefeu")
@@ -43,6 +44,9 @@ shader_parameter/tone3 = Color(1, 1, 1, 1)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_1eqy6"]
 radius = 8.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nnj3m"]
+shader = ExtResource("11_ya4ey")
 
 [node name="Main" type="Node2D" unique_id=1177477874]
 y_sort_enabled = true
@@ -103,3 +107,10 @@ shape = SubResource("CircleShape2D_1eqy6")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="SpikyFruit" unique_id=178719362]
 sprite_frames = ExtResource("8_85g3d")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1795813057]
+material = SubResource("ShaderMaterial_nnj3m")
+offset_left = 119.0
+offset_top = -137.0
+offset_right = 247.0
+offset_bottom = -9.0
