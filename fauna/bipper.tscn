@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c03xno56d8wsu"]
+
+[ext_resource type="Script" uid="uid://dqkifwywe26xe" path="res://scenes/player.gd" id="1_77ylk"]
+[ext_resource type="SpriteFrames" uid="uid://0abxys2g62s" path="res://fauna/bipper.aseprite" id="2_fdlda"]
+
+[node name="Bipper" type="CharacterBody2D" unique_id=2094391441]
+script = ExtResource("1_77ylk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1798076235]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=804996087]
+unique_name_in_owner = true
+sprite_frames = ExtResource("2_fdlda")
+animation = &"east"

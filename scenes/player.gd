@@ -49,6 +49,7 @@ func _physics_process(delta: float) -> void:
 	else:
 		if velocity.y > 0:
 			%AnimatedSprite2D.play("south")
+			print('playing south!')
 		elif velocity.y < 0:
 			%AnimatedSprite2D.play("north")
 		velocity.y = move_toward(velocity.y, 0, SPEED)
