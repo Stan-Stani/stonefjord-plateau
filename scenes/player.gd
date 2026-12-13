@@ -21,16 +21,12 @@ func _physics_process(delta: float) -> void:
 		velocity.x = horizontal_direction * SPEED
 		if velocity.x > 0:
 			%AnimatedSprite2D.play("walk_east")
-			%AnimatedSprite2D.flip_h = false
 		elif velocity.x < 0:
-			%AnimatedSprite2D.play("walk_east")
-			%AnimatedSprite2D.flip_h = true
+			%AnimatedSprite2D.play("walk_west")
 	else:
-		%AnimatedSprite2D.flip_h = false
 		
 		if velocity.x > 0:
 			%AnimatedSprite2D.play("east")
-			print('meow')
 		elif velocity.x < 0:
 			%AnimatedSprite2D.play("west")
 			
@@ -42,14 +38,11 @@ func _physics_process(delta: float) -> void:
 		velocity.y = vertical_direction * SPEED
 		if velocity.y > 0:
 			%AnimatedSprite2D.play("walk_south")
-			%AnimatedSprite2D.flip_h = false
 		elif velocity.y < 0:
 			%AnimatedSprite2D.play("walk_north")
-			%AnimatedSprite2D.flip_h = false
 	else:
 		if velocity.y > 0:
 			%AnimatedSprite2D.play("south")
-			print('playing south!')
 		elif velocity.y < 0:
 			%AnimatedSprite2D.play("north")
 		velocity.y = move_toward(velocity.y, 0, SPEED)

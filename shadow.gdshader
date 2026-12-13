@@ -31,17 +31,17 @@ void fragment() {
 	}
 	
 	 // Which tone is underneath?
-    vec3 behind = texture(screen_tex, SCREEN_UV).rgb;
-    vec3 tones[4] = vec3[4](tone0.rgb, tone1.rgb, tone2.rgb, tone3.rgb);
-    int idx = 0;
-    float best = 99.0;
-    for (int i = 0; i < 4; i++) {
-        float dist = distance(behind, tones[i]);
-        if (dist < best) { best = dist; idx = i; }
-    }
+	vec3 behind = texture(screen_tex, SCREEN_UV).rgb;
+	vec3 tones[4] = vec3[4](tone0.rgb, tone1.rgb, tone2.rgb, tone3.rgb);
+	int idx = 0;
+	float best = 99.0;
+	for (int i = 0; i < 4; i++) {
+		float dist = distance(behind, tones[i]);
+		if (dist < best) { best = dist; idx = i; }
+	}
 
-    // One step darker, stopping at black
-    COLOR = vec4(tones[max(idx - 1, 0)], 1.0);
+	// One step darker, stopping at black
+	COLOR = vec4(tones[max(idx - 1, 0)], 1.0);
 	
 	
 }
