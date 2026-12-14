@@ -12,6 +12,7 @@
 [ext_resource type="Script" uid="uid://cf3mm4lwwj5qt" path="res://flora/fruit/spiky_fruit.gd" id="8_choun"]
 [ext_resource type="Shader" uid="uid://bulw0kf3iglbv" path="res://shadow.gdshader" id="10_choun"]
 [ext_resource type="Shader" uid="uid://bxj8jhlwpl4hl" path="res://shaders/lessons/3.gdshader" id="11_ya4ey"]
+[ext_resource type="SpriteFrames" uid="uid://26p1k505p1bf" path="res://items/trifactor.aseprite" id="13_trceg"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_o6xl0"]
 texture = ExtResource("1_tefeu")
@@ -123,3 +124,9 @@ offset_left = 119.0
 offset_top = -137.0
 offset_right = 247.0
 offset_bottom = -9.0
+
+[node name="AnimatedSprite2D3" type="AnimatedSprite2D" parent="." unique_id=1787082451]
+position = Vector2(99, 149)
+sprite_frames = ExtResource("13_trceg")
+animation = &"blink"
+autoplay = "blink"
