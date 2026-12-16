@@ -74,7 +74,7 @@ script = ExtResource("2_jyhfs")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player" unique_id=1733302985]
 unique_name_in_owner = true
 sprite_frames = ExtResource("2_sugp2")
-animation = &"east"
+animation = &"south"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=181415971]
 position = Vector2(0, 2)
@@ -130,3 +130,5 @@ position = Vector2(99, 149)
 sprite_frames = ExtResource("13_trceg")
 animation = &"blink"
 autoplay = "blink"
+
+[connection signal="animation_finished" from="Player/AnimatedSprite2D" to="Player" method="_on_animated_sprite_2d_animation_finished"]
