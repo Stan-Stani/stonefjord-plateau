@@ -11,7 +11,7 @@
 [ext_resource type="SpriteFrames" uid="uid://qgidax4r3xiv" path="res://flora/fruit/spiky.aseprite" id="8_85g3d"]
 [ext_resource type="Script" uid="uid://cf3mm4lwwj5qt" path="res://flora/fruit/spiky_fruit.gd" id="8_choun"]
 [ext_resource type="Shader" uid="uid://bulw0kf3iglbv" path="res://shadow.gdshader" id="10_choun"]
-[ext_resource type="Shader" uid="uid://8f5lyah5yee5" path="res://shaders/lessons/5.3.gdshader" id="12_trceg"]
+[ext_resource type="Shader" uid="uid://i855gcfqvu2p" path="res://shaders/lessons/6_redux.gdshader" id="12_trceg"]
 [ext_resource type="SpriteFrames" uid="uid://26p1k505p1bf" path="res://items/trifactor.aseprite" id="13_trceg"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_o6xl0"]

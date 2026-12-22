@@ -1,7 +1,7 @@
 shader_type canvas_item;
 
-uniform int width_sprite_in_art_pixels = 16;
-uniform int height_sprite_in_art_pixels = 16;
+uniform int width_sprite_in_art_pixels = 8;
+uniform int height_sprite_in_art_pixels = 8;
 
 void vertex() {
 	// Called for every vertex the material is visible on.
